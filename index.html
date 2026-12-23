@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelrahman ElKhodary — Senior iOS Developer</title>
+<meta name="description" content="Senior iOS developer with 7+ years shipping native apps in Swift, SwiftUI and UIKit. Performance, CI/CD, Apple Watch and widgets. Open to roles in KSA, UAE, Kuwait and Egypt.">
+<meta name="theme-color" content="#0F172A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0F172A; --surface:#1B2336; --surface-2:#272F42; --line:#334155;
+  --fg:#F8FAFC; --muted:#A8B3C7; --accent:#22C55E; --on-accent:#0F172A;
+  --radius:14px; --maxw:1040px;
+  --font:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--on-accent);padding:.6rem 1rem;border-radius:8px;z-index:10}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+header.nav{position:sticky;top:0;background:rgba(15,23,42,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:1rem}
+.brand{font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:inline-block;padding:.65rem .8rem;color:var(--muted);text-decoration:none;border-radius:8px;font-size:.95rem}
+nav a:hover{color:var(--fg);background:var(--surface)}
+section{padding:4.5rem 0;scroll-margin-top:96px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;letter-spacing:-.02em;margin:.4rem 0 1rem;font-weight:800}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);letter-spacing:-.01em;margin:0 0 .5rem;font-weight:700}
+h3{margin:0 0 .4rem;font-size:1.2rem}
+.eyebrow{font:500 .85rem var(--mono);color:var(--accent);letter-spacing:.04em}
+.lede{font-size:1.15rem;color:var(--muted);max-width:62ch}
+.hero{padding-top:5.5rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:2.5rem;align-items:center}
+.portrait{margin:0;justify-self:end}
+.portrait img{display:block;width:260px;height:260px;object-fit:cover;object-position:50% 20%;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45);background:var(--surface)}
+.cta-row{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:.7rem 1.2rem;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);transition:background .2s,border-color .2s,transform .2s}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.btn.primary:hover{background:#4ADE80}
+.btn.ghost:hover{background:var(--surface);border-color:var(--muted)}
+.meta{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem;color:var(--muted);font-size:.95rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;margin-top:2rem}
+@media (min-width:900px){.stats{grid-template-columns:repeat(5,1fr)}.stat b{font-size:1.65rem;white-space:nowrap}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
+.stat b{display:block;font-size:2rem;line-height:1.1;font-weight:800;color:var(--accent)}
+.stat span{display:block;margin-top:.4rem;color:var(--muted);font-size:.92rem}
+.note{color:var(--muted);font-size:.85rem;margin-top:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem;margin-top:2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+.card .tag{font:500 .78rem var(--mono);color:var(--accent)}
+.card dl{margin:0;display:grid;gap:.5rem}
+.card dt{font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.card dd{margin:0}
+.card .link{margin-top:auto;color:var(--accent);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card .link:hover{text-decoration:underline}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}
+.chip{font:500 .82rem var(--mono);background:var(--surface-2);border:1px solid var(--line);padding:.35rem .7rem;border-radius:999px}
+.timeline{list-style:none;margin:2rem 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{padding:0 0 1.5rem 1.25rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline .when{font:500 .8rem var(--mono);color:var(--muted)}
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.5rem;margin:0}
+.quote p::before{content:"\201C";display:block;font:800 2.5rem/1 var(--font);color:var(--accent);margin-bottom:.25rem}
+.quote p{margin:0 0 .75rem}
+.quote cite{color:var(--muted);font-style:normal;font-size:.92rem}
+.list{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.75rem}
+.list a{display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:44px;padding:1rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none}
+.list a:hover{border-color:var(--accent)}
+.list small{color:var(--muted);font:500 .8rem var(--mono);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted);font-size:.92rem}
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal{opacity:0;transform:translateY(12px);transition:opacity .4s ease-out,transform .4s ease-out}
+  .js .reveal.in{opacity:1;transform:none}
+}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr;gap:1.5rem}.portrait{order:-1;justify-self:start}.portrait img{width:128px;height:128px;border-radius:16px}}
+@media (max-width:640px){section{padding:3.25rem 0}.hero{padding-top:3.5rem}nav a{padding:.65rem .55rem}.brand{font-size:.95rem}header.nav .wrap{flex-wrap:wrap;padding-top:.25rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Abdelrahman ElKhodary</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Senior iOS Developer · Cairo, Egypt</p>
+        <h1>I ship fast, small, reliably released iOS apps.</h1>
+        <p class="lede">7+ years in Swift, SwiftUI and UIKit. I optimize app size and speed, automate releases, and build Apple Watch, widget and extension features for apps people use every day.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="mailto:abdelrahman.elkhodary114@gmail.com">Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/abdelrahman-elkhodary/" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://github.com/AbdelrahmanElKhodary114" rel="noopener">GitHub</a>
+        </div>
+        <p class="meta"><span>Open to roles in Saudi Arabia, UAE, Kuwait and Egypt</span><span>On-site · Hybrid · Remote</span></p>
+      </div>
+      <figure class="portrait">
+        <picture>
+          <source srcset="portrait.webp" type="image/webp">
+          <img src="portrait.jpg" alt="Portrait of Abdelrahman ElKhodary" width="260" height="260" fetchpriority="high" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>81K</b><span>App Store ratings on AlMosaly, 4.7★</span></div>
+      <div class="stat" role="listitem"><b>~30%</b><span>smaller AlMosaly app via asset optimization and On-Demand Resources</span></div>
+      <div class="stat" role="listitem"><b>~35%</b><span>faster AlMosaly, measured with timing and profiling</span></div>
+      <div class="stat" role="listitem"><b>−80%</b><span>crash rate on BlinkApp after a full refactor (Crashlytics)</span></div>
+      <div class="stat" role="listitem"><b>~25 → ~12 min</b><span>archive and upload at QPN with Fastlane and GitHub Actions</span></div>
+    </div>
+    <p class="note">Figures marked “~” are my own measurements, rounded.</p>
+  </div>
+</section>
+
+<section id="work" class="reveal">
+  <div class="wrap">
+    <p class="eyebrow">Selected work</p>
+    <h2>Apps in the App Store today</h2>
+    <p class="lede">Case studies follow the same shape: the problem, what I did, the result.</p>
+    <div class="grid">
+
+      <article class="card">
+        <span class="tag">Madar Software · 2023–2024</span>
+        <h3>AlMosaly — prayer, Quran and Qibla</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>A large, long-lived app was heavy to download and slow at launch.</dd></div>
+          <div><dt>What I did</dt><dd>Optimized assets, removed unused assets and dependencies, added On-Demand Resources. Moved non-critical work to background threads, deferred launch tasks and removed repeated recalculations. Built Apple Watch, widget and notification-extension features; extended App Groups.</dd></div>
+          <div><dt>Result</dt><dd>~30% smaller, ~35% faster. 4.7★ across 81K ratings.</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/us/app/almosaly-azkar-athan-qibla/id438091943" rel="noopener">View on the App Store</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">QPN · 2024–2026</span>
+        <h3>Kashkom — shopping and ads</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Releases were manual and error-prone; QA builds could reach production.</dd></div>
+          <div><dt>What I did</dt><dd>Acting lead of two iOS developers. Modularized with Swift Package Manager, raised unit-test coverage to ~85%, introduced code reviews, automated build, test and release with Fastlane and GitHub Actions.</dd></div>
+          <div><dt>Result</dt><dd>Archive and upload went from ~25 to ~12 minutes; wrong-configuration and QA-in-production mistakes stopped.</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/eg/app/kashkom/id1600215119" rel="noopener">View on the App Store</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">QPN · 2024–2026</span>
+        <h3>Sufra Mart — grocery delivery</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>A fast-moving delivery app needed a codebase that could ship safely.</dd></div>
+          <div><dt>What I did</dt><dd>Acting lead on the iOS team. Modularized with Swift Package Manager and shared the same automated release pipeline.</dd></div>
+          <div><dt>Result</dt><dd>Live on the App Store with quick re-order and flexible payments.</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/kw/app/sufra-mart/id6749177561" rel="noopener">View on the App Store</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Freelance</span>
+        <h3>Livish — beauty e-commerce (Flutter)</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>A Kuwait retailer needed a native-feeling shopping app on iOS and Android.</dd></div>
+          <div><dt>What I did</dt><dd>Senior iOS developer on a Flutter app for a freelance client.</dd></div>
+          <div><dt>Result</dt><dd>1,000+ brands, multiple payment options, delivery across Kuwait. 1K+ downloads on Google Play.</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/us/app/livish-perfumes-beauty/id6762227683" rel="noopener">View on the App Store</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">OPTIMIZA Digital · 2023–2024</span>
+        <h3>Koora Kings — match predictions</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>A football prediction app needed new social features and stability work.</dd></div>
+          <div><dt>What I did</dt><dd>Built social-media features, extended existing functionality and fixed bugs (part-time, remote).</dd></div>
+          <div><dt>Result</dt><dd>4.8★ on the App Store, actively updated.</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/eg/app/koora-kings-fantasy-football/id1485247377" rel="noopener">View on the App Store</a>
+      </article>
+
+      <article class="card">
+        <span class="tag">Freelance</span>
+        <h3>Ameen for Therapists</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Patients needed in-home physiotherapy booked reliably.</dd></div>
+          <div><dt>What I did</dt><dd>Senior iOS developer on booking, therapist matching and secure payments for a freelance client.</dd></div>
+          <div><dt>Result</dt><dd>Live on the App Store (Arabic and English).</dd></div>
+        </dl>
+        <a class="link" href="https://apps.apple.com/th/app/ameen-for-therapists/id1626987463" rel="noopener">View on the App Store</a>
+      </article>
+    </div>
+
+    <h3 style="margin-top:3rem">Earlier technical stories</h3>
+    <div class="grid">
+      <article class="card"><span class="tag">BlinkApp · 2022–2023</span><h3>Crash detection, −80% crashes</h3><p>Integrated an on-device TensorFlow Lite model built by senior engineers, built the sensor-data collection and preprocessing behind it, and led a full refactor that cut the crash rate by 80% (Crashlytics).</p></article>
+      <article class="card"><span class="tag">Eyesler · 2021–2022</span><h3>CarMate — secure IoT control</h3><p>Refactored an anti-theft app, encrypted device communication with CRC-16 checks on every packet, and built real-time remote immobilization.</p></article>
+      <article class="card"><span class="tag">MMB Tech · 2020–2021</span><h3>Mazadi — live bidding</h3><p>Real-time auctions with Socket.IO and outbid push notifications, plus three other apps delivered end to end.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2>Seven years, mostly consumer apps</h2>
+    <ol class="timeline">
+      <li><span class="when">May 2024 – May 2026</span><h3>Senior iOS Developer, Quantum Promoting Network</h3><p>Kashkom and Sufra Mart. Acting lead of two developers, SPM modularization, test coverage, release automation.</p></li>
+      <li><span class="when">Nov 2023 – Sep 2024</span><h3>Senior iOS Developer, OPTIMIZA Digital Inc (part-time)</h3><p>Social features and bug fixes, including Koora Kings.</p></li>
+      <li><span class="when">Jun 2023 – Apr 2024</span><h3>Senior iOS Developer, Madar Software</h3><p>AlMosaly: app size, performance, Watch, widgets and extensions.</p></li>
+      <li><span class="when">Jun 2022 – May 2023</span><h3>Senior iOS Developer, BlinkApp</h3><p>On-device crash detection and a full refactor.</p></li>
+      <li><span class="when">Mar 2021 – May 2022</span><h3>iOS Developer, Eyesler Technologies</h3><p>CarMate IoT app with encrypted communication.</p></li>
+      <li><span class="when">Apr 2020 – Feb 2021</span><h3>iOS Developer, MMB Tech</h3><p>Four apps delivered end to end.</p></li>
+      <li><span class="when">Aug 2019 – Mar 2020</span><h3>iOS Developer, Freelance</h3><p>5+ client projects from requirements to App Store release.</p></li>
+    </ol>
+    <div class="chips" aria-label="Skills">
+      <span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">Combine</span><span class="chip">RxSwift</span><span class="chip">WidgetKit</span><span class="chip">WatchKit</span><span class="chip">Core Data</span><span class="chip">SPM</span><span class="chip">Fastlane</span><span class="chip">GitHub Actions</span><span class="chip">XCTest</span><span class="chip">Crashlytics</span><span class="chip">Flutter</span><span class="chip">Objective-C</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <p class="eyebrow">What colleagues say</p>
+    <h2>Recommendations</h2>
+    <div class="grid">
+      <blockquote class="quote"><p>His leadership, technical expertise, and hard work make him an outstanding asset to any team.</p><cite>Hady Helal, Senior iOS Developer, same team (LinkedIn, Nov 2024)</cite></blockquote>
+      <blockquote class="quote"><p>Abdulrahman consistently demonstrated leadership, taking ownership of critical tasks while collaborating effectively with both the development and marketing teams.</p><cite>Omar Elbakdady, Growth Marketing Manager, Kashkom (LinkedIn, Nov 2024)</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="writing" class="reveal">
+  <div class="wrap">
+    <p class="eyebrow">Writing and code</p>
+    <h2>Notes from production work</h2>
+    <ul class="list">
+      <li><a href="https://medium.com/@abdelrahman.elkhodary114" rel="noopener"><span>Building Custom Communication Notifications in iOS</span><small>309 claps</small></a></li>
+      <li><a href="https://medium.com/@abdelrahman.elkhodary114" rel="noopener"><span>App Group in iOS</span><small>201 claps</small></a></li>
+      <li><a href="https://medium.com/@abdelrahman.elkhodary114" rel="noopener"><span>On-Demand Resources (ODR) in iOS with Swift</span><small>101 claps</small></a></li>
+      <li><a href="https://github.com/AbdelrahmanElKhodary114/BugIt" rel="noopener"><span>BugIt — Swift, MVVM, Share Extension, Google Sheets</span><small>GitHub</small></a></li>
+      <li><a href="https://github.com/AbdelrahmanElKhodary114/RepoFinder" rel="noopener"><span>RepoFinder — Clean Architecture, MVVM, SwiftUI, unit tests</span><small>GitHub</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2>Hiring for a senior iOS role?</h2>
+    <p class="lede">I’m available now. The fastest way to reach me is email.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="mailto:abdelrahman.elkhodary114@gmail.com">abdelrahman.elkhodary114@gmail.com</a>
+      <a class="btn ghost" href="tel:+201223545898">+20 122 354 5898</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/abdelrahman-elkhodary/" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Abdelrahman ElKhodary · Cairo, Egypt</div></footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}});
+  },{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
