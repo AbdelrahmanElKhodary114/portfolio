@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio.elkhodary.dpdns.org/sitemap.xml
